@@ -1,0 +1,32 @@
+{
+ "baseline_prevalence": {
+  "roc_auc": 0.5024,
+  "pr_auc": 0.0593,
+  "recall_top10pct": 0.0973,
+  "precision_top10pct": 0.0575
+ },
+ "size_only_rate": {
+  "roc_auc": 0.7518,
+  "pr_auc": 0.2215,
+  "recall_top10pct": 0.468,
+  "precision_top10pct": 0.2766
+ },
+ "logistic": {
+  "roc_auc": 0.8396,
+  "pr_auc": 0.3935,
+  "recall_top10pct": 0.5488,
+  "precision_top10pct": 0.3244
+ },
+ "lightgbm": {
+  "roc_auc": 0.8516,
+  "pr_auc": 0.4271,
+  "recall_top10pct": 0.5716,
+  "precision_top10pct": 0.3379
+ },
+ "lightgbm_no_bird_info": {
+  "roc_auc": 0.7665,
+  "pr_auc": 0.2533,
+  "recall_top10pct": 0.4154,
+  "precision_top10pct": 0.2456
+ }
+}
